@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Colorful Weather Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="colorful-bg">
+  <div class="container">
+    <h1>Weather Dashboard</h1>
+
+    <div class="search-section">
+      <input type="text" id="cityInput" placeholder="Enter city name" class="input-field" />
+      <button onclick="getWeather()" class="search-button">Search</button>
+    </div>
+
+    <button onclick="toggleTemp()" class="toggle-button">Switch °C / °F</button>
+
+    <!-- Loading Spinner -->
+    <div id="loadingSpinner" class="spinner-wrap" aria-live="polite" aria-label="Loading weather">
+      <div class="spinner"></div>
+      <p>Fetching weather...</p>
+    </div>
+
+    <div id="weatherResult" class="weather-result"></div>
+
+    <!-- Recent Searches -->
+    <div class="recent-section">
+      <h3>Recent Searches</h3>
+      <div id="recentSearches" class="recent-list"></div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
